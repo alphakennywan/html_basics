@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vixon</title>
+    <style>
+        *{
+            padding: 0%;
+            border: 0%;
+        }
+        body{
+            background-image: white;
+            font-family: 'Courier New', Courier, monospace;
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-items: center;
+            align-items: center;
+
+        }
+        .container{
+            background-color: aliceblue;
+            padding: 80px;
+            border-radius: 10px;
+            border: black 2px solid;
+            box-shadow: 0 10px 14px black;
+        }
+        .container h2{
+            font-weight: bold;
+            font-size: 48px;
+        }
+        .reg input{
+            width: 100%;
+            border-radius: 10px;
+            padding: 10px;
+            margin: 10px;
+        }
+        .reg label{
+            margin-bottom: 50px;
+        }
+        button{
+            width: 90%;
+            padding: 10px;
+            background-color: blue;
+            border: none;
+            transition: all 0.3s;
+            cursor: pointer;
+
+        }
+        button:focus{
+            outline: none;
+            background-color: aqua;
+            border: purple solid 3px;
+            transform: scale(1.05);
+
+        }
+        button:hover{
+            background-color: aliceblue;
+            
+        }
+
+        
+
+    </style>
+</head>
+<body>
+    <form>
+    <div class="container">
+        <h2>Create account</h2>
+        <div class="reg"><label for="firstname">Firstname</label>
+            <input type="text" name="firstname" id="firstname" required placeholder="Enter Firstname">
+        </div>
+        <div class="reg">
+            <label for="lastname"> Last Name</label>
+            <input type="text" name="lastname" id="lastname" required placeholder="Enter Last Name">
+        </div>
+        <div class="reg">
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" required placeholder="Enter your Email">
+        </div>
+        <div class="inline">
+            <label for="gender"><input type="radio" name="male" id="gender">Male</label>
+            <label for="gender"><input type="radio" name="female" id="gender"> Female</label>
+            <label for="gender"><input type="radio" name="custom" id="gender">Custom</label>
+        </div>
+        <button type="submit">Create account</button>
+    </form>
+
+
+
+
+
+
+    </div>    
+
+    
+</body>
+</html>
